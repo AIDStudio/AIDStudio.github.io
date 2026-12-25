@@ -19,3 +19,5 @@ The download buttons point to the relative path `apk/AIDEngine.apk`. No code cha
 
 ## Important
 The APK is not included in this website package. Add your own tested release build as `apk/AIDEngine.apk` before publishing. The site does not display a hard-coded app version, so it will not become stale when you release a new APK.
+
+Mobile layout remains in its phone composition on small touch devices even when the browser is zoomed out. Pinch zoom is intentionally not disabled for accessibility.

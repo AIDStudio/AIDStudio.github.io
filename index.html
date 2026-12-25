@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="AID Games Engine – Androidos 3D FPS játékmotor és 2D pályaszerkesztő. Töltsd le az alkalmazást.">
+  <title>AID Games Engine — Create. Build. Play.</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="AID Games Engine home">
+      <img src="assets/icon.png" alt="" class="brand-icon">
+      <span>AID <b>GAMES ENGINE</b></span>
+    </a>
+    <nav class="nav">
+      <a href="#features" data-i18n="navFeatures">Funkciók</a>
+      <a href="#workflow" data-i18n="navWorkflow">Működés</a>
+      <a href="#requirements" data-i18n="navRequirements">Követelmények</a>
+    </nav>
+    <div class="top-actions">
+      <button class="lang-switch" id="langSwitch" type="button" aria-label="Switch language">EN</button>
+      <a class="button button-small button-outline" href="#download" data-i18n="navDownload">Letöltés</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">ANDROID FPS GAME ENGINE</span></div>
+        <h1><span data-i18n="heroLine1">Alkosd meg.</span><br><span class="gradient" data-i18n="heroLine2">Építsd fel.</span><br><span data-i18n="heroLine3">Játszd végig.</span></h1>
+        <p class="hero-text" data-i18n="heroText">Készíts saját 3D FPS pályákat Androidon egy mobilra tervezett 2D szerkesztővel és natív 3D megjelenítéssel.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="apk/AIDEngine.apk" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg>
+            <span data-i18n="downloadNow">AIDEngine.apk letöltése</span>
+          </a>
+          <a class="button button-ghost" href="#features" data-i18n="explore">Funkciók megismerése <span>↘</span></a>
+        </div>
+        <div class="hero-meta"><span><i></i> Android</span><span><i></i> ARM64</span><span><i></i> OpenGL ES 3.0</span></div>
+      </div>
+      <div class="hero-visual" aria-label="AID Games Engine abstract interface artwork">
+        <div class="visual-grid"></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="engine-card card-back"><span class="card-kicker">LEVEL EDITOR</span><div class="mini-map"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="card-foot"><span>TOP VIEW</span><span class="tiny-status">READY</span></div></div>
+        <div class="engine-card card-front"><div class="window-head"><span></span><span></span><span></span><label>SCENE PREVIEW</label></div><div class="scene"><div class="scene-sun"></div><div class="scene-floor"></div><div class="scene-wall wall-one"></div><div class="scene-wall wall-two"></div><div class="scene-player"></div><div class="scene-cross">+</div></div><div class="preview-foot"><span>3D RUNTIME</span><span>OPENGL ES</span></div></div>
+        <div class="float-tag tag-top"><span class="tag-dot"></span> EDIT · TEST · BUILD</div>
+        <div class="float-tag tag-bottom">C++20 <b>×</b> KOTLIN</div>
+      </div>
+    </section>
+
+    <section class="trust-strip section-wrap">
+      <div><strong>2D</strong><span data-i18n="statEditor">szerkesztőnézet</span></div>
+      <div><strong>3D</strong><span data-i18n="statRuntime">valódi 3D futtatás</span></div>
+      <div><strong>FPS</strong><span data-i18n="statGameplay">FPS játékmenet</span></div>
+      <div><strong>Android</strong><span data-i18n="statPlatform">mobilplatform</span></div>
+    </section>
+
+    <section class="section-wrap content-section" id="features">
+      <div class="section-heading"><div class="eyebrow" data-i18n="featuresEyebrow">ESZKÖZÖK ALKOTÓKNAK</div><h2 data-i18n="featuresTitle">A pályaszerkesztéstől<br><span class="gradient">az FPS játékmenetig.</span></h2><p data-i18n="featuresLead">A szükséges alapvető eszközök egyetlen Androidos fejlesztői környezetben.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">⌗</div><h3 data-i18n="f1Title">2D pályaszerkesztő</h3><p data-i18n="f1Text">Felülnézeti és oldalnézeti munkamód, objektumelhelyezés, transzformációk, rétegek, csoportok és tilemap munkafolyamat.</p><span class="feature-index">01 / EDITOR</span></article>
+        <article class="feature-card"><div class="feature-icon">◈</div><h3 data-i18n="f2Title">3D megjelenítés</h3><p data-i18n="f2Text">OpenGL ES 3.0-alapú renderelés, textúrázott geometria, OBJ modellek, anyagparaméterek, fények és utófeldolgozás.</p><span class="feature-index">02 / RENDER</span></article>
+        <article class="feature-card"><div class="feature-icon">⌁</div><h3 data-i18n="f3Title">FPS játékrendszerek</h3><p data-i18n="f3Text">Első személyű irányítás, fegyverek, újratöltés, életerő, páncél, ellenfelek, pickupok, ajtók és triggerek.</p><span class="feature-index">03 / GAMEPLAY</span></article>
+        <article class="feature-card"><div class="feature-icon">▦</div><h3 data-i18n="f4Title">Pályák és játékcsomagok</h3><p data-i18n="f4Text">JSON-alapú pályaadatok, beépített Demo Game, több tesztpálya, valamint importálható és exportálható GAME.SX csomagok.</p><span class="feature-index">04 / CONTENT</span></article>
+      </div>
+    </section>
+
+    <section class="workflow-section" id="workflow"><div class="section-wrap workflow-inner">
+      <div class="workflow-copy"><div class="eyebrow" data-i18n="workflowEyebrow">EGYSZERŰ ALKOTÁSI FOLYAMAT</div><h2 data-i18n="workflowTitle">Tervezd meg 2D-ben.<br><span class="gradient">Éld át 3D-ben.</span></h2><p data-i18n="workflowText">A szerkesztőben felépíted a pályát, majd a motor ugyanazt a pályaadat-útvonalat használja az előnézethez és a futtatáshoz.</p></div>
+      <div class="steps">
+        <div class="step"><b>01</b><div><h3 data-i18n="step1Title">Építsd fel a pályát</h3><p data-i18n="step1Text">Helyezz el falakat, padlókat, ajtókat, fényeket, modelleket és interaktív elemeket.</p></div></div>
+        <div class="step"><b>02</b><div><h3 data-i18n="step2Title">Állítsd be a részleteket</h3><p data-i18n="step2Text">Szerkeszd a transzformációkat, anyagokat, textúrákat, ütközéseket és játékelemeket.</p></div></div>
+        <div class="step"><b>03</b><div><h3 data-i18n="step3Title">Teszteld a játékot</h3><p data-i18n="step3Text">Nézd meg a 3D előnézetet, majd próbáld ki az FPS játékmenetet Androidon.</p></div></div>
+      </div>
+    </div></section>
+
+    <section class="section-wrap requirements-section" id="requirements">
+      <div class="requirements-card"><div><div class="eyebrow" data-i18n="requirementsEyebrow">TECHNOLÓGIA</div><h2 data-i18n="requirementsTitle">Androidra tervezve.</h2><p data-i18n="requirementsText">A natív motor ARM64 célplatformra készült, az Android alkalmazásfelület Kotlin-alapú.</p></div><div class="tech-list"><span>C++20</span><span>OpenGL ES 3.0</span><span>Android NDK</span><span>EGL + JNI</span><span>Kotlin</span><span>ARM64</span></div></div>
+      <p class="fine-print" data-i18n="requirementsNote">A tényleges kompatibilitás készülékenként eltérhet. A nagyobb pályák, külső modellek és hosszú futási idő külön tesztelést igényelhetnek.</p>
+    </section>
+
+    <section class="download-section" id="download"><div class="section-wrap download-panel">
+      <div class="download-glow"></div><div class="download-content"><div class="eyebrow"><span class="pulse"></span><span data-i18n="downloadEyebrow">KEZDŐDHET AZ ALKOTÁS</span></div><h2 data-i18n="downloadTitle">Töltsd le az<br><span class="gradient">AID Games Engine-t.</span></h2><p data-i18n="downloadText">Az Android telepítő közvetlenül erről az oldalról érhető el.</p><a class="button button-primary button-download" href="apk/AIDEngine.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg><span data-i18n="downloadNow">AIDEngine.apk letöltése</span></a><p class="download-path"><span data-i18n="filePathLabel">Letöltési fájl:</span> <code>apk/AIDEngine.apk</code></p></div>
+      <div class="download-mark"><img src="assets/icon.png" alt="AID Games Engine app icon"><span>AID<br><b>ENGINE</b></span></div>
+    </div></section>
+  </main>
+
+  <footer class="footer"><div class="section-wrap footer-inner"><a class="brand footer-brand" href="#home"><img src="assets/icon.png" alt=""><span>AID <b>GAMES ENGINE</b></span></a><span>© <span id="year"></span> AIDStudio (Ody)</span><a href="#home" data-i18n="backTop">Vissza az oldal tetejére ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
